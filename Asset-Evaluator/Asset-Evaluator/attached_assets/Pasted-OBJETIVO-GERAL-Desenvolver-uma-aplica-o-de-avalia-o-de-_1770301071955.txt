@@ -1,0 +1,154 @@
+OBJETIVO GERAL
+
+Desenvolver uma aplicação de avaliação de satisfação (secretaria/serviço) que:
+
+Recolhe feedback do utilizador
+
+Persiste dados numa base de dados relacional
+
+Apresenta estatísticas e análises numa área administrativa
+
+Permite exportação de dados
+
+Demonstra boas práticas de UX/UI, organização e pensamento crítico
+
+1️⃣ INTERFACE PÚBLICA (FULL SCREEN – TABLET FRIENDLY)
+
+Criar uma interface pública em ecrã inteiro, adequada a tablets, com:
+
+🔘 Três botões principais (emojis grandes e centrados):
+
+😃 Muito satisfeito
+
+🙂 Satisfeito
+
+😔 Insatisfeito
+
+⚙️ Comportamento obrigatório:
+
+Feedback visual imediato após clique
+
+Mensagem temporária de agradecimento (ex.: “Obrigado pelo seu feedback!”)
+
+Bloqueio de múltiplos cliques consecutivos (timeout de alguns segundos)
+
+📝 Registo automático no clique:
+
+Grau de satisfação
+
+Data
+
+Hora
+
+Dia da semana (campo adicional)
+
+2️⃣ BASE DE DADOS (SQLite)
+
+A aplicação deve:
+
+Criar automaticamente a base de dados ao iniciar
+
+Usar SQLite
+
+Conter pelo menos os campos:
+
+id
+
+grau_satisfacao
+
+data
+
+hora
+
+dia_semana
+
+Garantir persistência correta
+
+Permitir consultas agregadas (contagens, filtros por data)
+
+3️⃣ ÁREA DE ADMINISTRADOR (OBRIGATÓRIA)
+🔐 Acesso ao painel:
+
+URL reservada (exemplo: /admin_2026)
+
+Proteção por senha simples: 1234
+
+A autenticação pode ser básica (formulário simples)
+
+⚙️ Acesso visual alternativo:
+
+Adicionar um ícone de engrenagem (⚙️) fixo no canto inferior direito
+
+Ao clicar na engrenagem:
+
+Pedir a senha
+
+Redirecionar para o painel de administração
+
+📊 Estatísticas no painel:
+
+Totais por tipo de satisfação
+
+Percentagens relativas
+
+Gráfico de barras (Chart.js)
+
+Gráfico circular (Chart.js)
+
+📅 Análise temporal:
+
+Filtragem por dia
+
+Visualização apenas do dia atual
+
+Comparação entre dias diferentes
+
+📋 Histórico:
+
+Tabela com todos os registos
+
+Ordenação por data (mais recente primeiro)
+
+Paginação simples ou limite de registos visíveis
+
+4️⃣ EXPORTAÇÃO DE DADOS
+
+Implementar exportação de dados para:
+
+CSV (compatível com Excel)
+
+TXT
+
+(Opcional) exportação filtrada por data
+
+5️⃣ USABILIDADE E RESPONSIVIDADE
+
+A interface deve:
+
+Adaptar-se a tablet, smartphone e computador
+
+Usar botões grandes, legíveis e acessíveis
+
+Respeitar princípios básicos de UX/UI
+
+Ter layout simples, claro e intuitivo
+
+6️⃣ REQUISITOS TÉCNICOS
+
+Usar obrigatoriamente:
+
+Python 3
+
+Flask
+
+SQLite
+
+HTML5 / CSS3
+
+JavaScript
+
+Chart.js
+
+GitHub (estrutura pronta para repositório)
+
+Preparado para deploy em plataforma gratuita (ex.: Render)
